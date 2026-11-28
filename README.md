@@ -60,7 +60,19 @@ Sample Questions
 Project Objective
 
 To simplify access to meeting knowledge by transforming stored meeting information into a searchable, conversational knowledge assistant.
+Project Workflow
 
+1. Meeting Data Entry: Users enter meeting information, discussion points, task updates, and completion status through the Oracle APEX application.
+
+2. Embedding Generation: The Vectorize Data process generates embeddings using the Nomic embedding model.
+
+3. Vector Storage: Generated embeddings are stored in Oracle AI Vector Search for semantic retrieval.
+
+4. Context Retrieval: When a user submits a question, relevant meeting information is retrieved using vector similarity search.
+
+5. AI Response Generation: Llama 3.2 uses the retrieved context to generate relevant, context-aware responses.
+
+6. Chatbot Interaction: Users receive answers through the Oracle APEX AI Assistant.
 
 ## Architecture Diagram
 
