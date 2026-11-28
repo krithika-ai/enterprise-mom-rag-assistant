@@ -85,6 +85,14 @@ flowchart TD
     E --> F[Context-Aware Response]
     F --> G[Oracle APEX Chatbot]
 ```
+Future Enhancements
+
+- Improve semantic search accuracy and relevance.
+- Add source references to chatbot responses.
+- Maintain conversation history for better user experience.
+- Introduce advanced filtering by meeting date, category, and task status.
+- Explore additional AI capabilities for meeting insights and action-item analysis.
+
 ### MoM Knowledge Assistant – UI Mockup
 
 
