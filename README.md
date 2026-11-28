@@ -60,3 +60,17 @@ Sample Questions
 Project Objective
 
 To simplify access to meeting knowledge by transforming stored meeting information into a searchable, conversational knowledge assistant.
+
+
+## Architecture Diagram
+
+```mermaid
+flowchart TD
+    A[Meeting Information] --> B[Embedding Generation]
+    B --> C[Oracle AI Vector Search]
+    C --> D[Relevant Context Retrieval]
+    D --> E[Llama 3.2]
+    E --> F[Context-Aware Response]
+    F --> G[Oracle APEX Chatbot]
+```
+
