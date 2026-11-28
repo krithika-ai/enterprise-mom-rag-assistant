@@ -73,4 +73,9 @@ flowchart TD
     E --> F[Context-Aware Response]
     F --> G[Oracle APEX Chatbot]
 ```
+### MoM Knowledge Assistant – UI Mockup
+
+![MoM Dashboard](screenshots/mom-dashboard-mockup.png)
+
+*Conceptual UI design for the independent demo application.*
 
