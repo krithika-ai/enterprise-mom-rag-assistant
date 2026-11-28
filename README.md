@@ -75,7 +75,8 @@ flowchart TD
 ```
 ### MoM Knowledge Assistant – UI Mockup
 
-![MoM Dashboard](screenshots/mom-dashboard-mockup.png)
+
+![MoM Dashboard](/mom-dashboard-mockup.png)
 
 *Conceptual UI design for the independent demo application.*
 
